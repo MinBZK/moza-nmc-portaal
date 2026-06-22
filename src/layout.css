@@ -1,0 +1,206 @@
+/* Shell grid: sidebar + main content */
+.rp-shell {
+  width: 100%;
+}
+
+.rp-shell-grid {
+  display: grid;
+  grid-template-columns: 16rem 1fr;
+  align-items: start;
+  gap: 0;
+}
+
+@media (width <= 1007px) {
+  .rp-shell-grid {
+    grid-template-columns: 1fr;
+  }
+  .rp-sidenav {
+    display: none;
+  }
+}
+
+/* Sidebar */
+.rp-sidenav {
+  border-right: 1px solid var(--semantics-dividers-color);
+  align-self: start;
+  min-height: 70vh;
+  padding: 1.25rem 0.75rem 2rem;
+  position: sticky;
+  top: 0;
+}
+
+.rp-sidenav-group {
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.6;
+  margin: 1rem 0.5rem 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.rp-sidenav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rp-sidenav a {
+  color: inherit;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.6rem;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+.rp-sidenav a:hover {
+  background: var(--semantics-surfaces-tinted-background-color);
+}
+
+.rp-sidenav a.rp-active {
+  background: var(--semantics-surfaces-tinted-background-color);
+  font-weight: 700;
+}
+
+.rp-sidenav nldd-icon {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+/* Main content */
+.rp-main {
+  padding: 1.5rem 2rem 4rem;
+  min-width: 0;
+}
+
+@media (width <= 768px) {
+  .rp-main {
+    padding: 1rem 1rem 3rem;
+  }
+}
+
+/* Page header (title + action button) */
+.rp-page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.rp-page-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Metric cards */
+.rp-metric-link {
+  color: inherit;
+  text-decoration: none;
+  display: flex;
+  align-self: stretch;
+  height: 100%;
+}
+
+.rp-metric-link nldd-card {
+  width: 100%;
+  height: 100%;
+}
+
+.rp-metric-top {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.rp-metric-top nldd-icon {
+  opacity: 0.7;
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.rp-metric-value {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.rp-metric-label {
+  margin-top: 0.25rem;
+  font-weight: 600;
+}
+
+.rp-metric-sub {
+  opacity: 0.65;
+  font-size: 0.85rem;
+}
+
+/* Section head (title row + badge/link) */
+.rp-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+/* App card */
+.rp-app-card-link {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+.rp-app-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rp-app-head nldd-icon {
+  opacity: 0.7;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.rp-app-stack {
+  opacity: 0.65;
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+}
+
+.rp-app-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+/* Status / meta list */
+.rp-wp-meta {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.rp-wp-meta li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.rp-wp-meta li span {
+  opacity: 0.65;
+}
+
+/* Card body padding — replaces nldd-container padding="20" */
+.rp-card-body {
+  padding: 20px;
+}

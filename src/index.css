@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "RijksSansWeb";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/RijksSansWeb-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "RijksSansWeb";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/RijksSansWeb-Italic.woff2") format("woff2");
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: "RijksSansWeb", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+nldd-page {
+  min-height: 100%;
+  /* Suppress the built-in sticky-header scroll gradient */
+  --_background-color: transparent;
+}

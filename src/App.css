@@ -1,0 +1,36 @@
+.card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.03),
+    rgba(255, 255, 255, 0.01)
+  );
+  border-radius: 12px;
+  padding: 36px;
+  max-width: 720px;
+  width: 100%;
+  margin: 40px auto;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
+  text-align: center;
+}
+.card h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.card p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+.actions a {
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  background: linear-gradient(90deg, var(--accent), #4f46e5);
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.25);
+}
